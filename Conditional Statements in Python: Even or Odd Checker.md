@@ -25,12 +25,12 @@ else:
 ## Output
 Test Case 1 (Even):
 
-Plaintext
 Enter a number: 4
+
 EVEN
+
 Test Case 2 (Odd):
 
-Plaintext
 Enter a number: 7
 ODD
 
