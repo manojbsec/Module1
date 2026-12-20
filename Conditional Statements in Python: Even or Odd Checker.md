@@ -32,6 +32,7 @@ EVEN
 Test Case 2 (Odd):
 
 Enter a number: 7
+
 ODD
 
 ## Result
